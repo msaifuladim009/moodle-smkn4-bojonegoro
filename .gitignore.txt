@@ -1,0 +1,5 @@
+/moodledata/
+config.php
+/cache/
+/temp/
+/sessions/
